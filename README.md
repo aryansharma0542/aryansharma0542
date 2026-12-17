@@ -26,9 +26,9 @@
     <td width="54%" valign="top">
       <p><strong>What drives my work</strong></p>
       <ul>
-        <li>🎓 <strong>B.Tech in Information Technology</strong></li>
-        <li>⚛️ Crafting clean, component-driven interfaces with <strong>React.js</strong></li>
-        <li>🤖 Exploring practical <strong>AI integrations</strong> for everyday web apps</li>
+     <li>🚀 Learning new technologies and improving my skills</li>
+  <li>💡 Building projects and exploring new ideas</li>
+  <li>🛠️ Solving problems through coding</li>
       </ul>
     </td>
     <td width="46%" valign="top">
