@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&section=header&reversal=false&text=Aryan+Sharma&textBg=false&fontSize=50&fontAlign=50&fontAlignY=50&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=75&desc=MERN+Stack+Learner" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=gradient&section=header&reversal=false&text=Aryan+Sharma&textBg=false&fontSize=50&fontAlign=50&fontAlignY=50&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=75&desc=MERN+Stack+Learner" width="100%" />
 
   <br />
 
