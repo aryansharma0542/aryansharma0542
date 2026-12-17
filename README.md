@@ -14,6 +14,7 @@
 &nbsp;&nbsp;&nbsp;
 <img src="./assets/linkedin.svg" width="40" alt="linkedin" >
   <img src="./assets/github (2).svg" width="40" alt="Git" >
+   <img src="./assets/github (3).svg" width="40" alt="Git" >
 </div>
 
 <p align="center">I build modern, responsive, and user-focused web applications with clean architecture, thoughtful UI/UX, and practical real-world functionality.</p>
