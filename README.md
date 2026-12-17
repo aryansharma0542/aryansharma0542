@@ -89,3 +89,6 @@ i use `React.js` for frontend development
 <img src="./assets/react.svg" width="50" alt="React Logo"> 
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=25&duration=3000&pause=1000&color=42F79C&background=FF70B300&width=435&lines=Mern+Stack+Developer;Reactjs+Developer;Flutter+Enthusiast)](https://git.io/typing-svg)
+
+
+[![My Skills](https://skillicons.dev/icons?i=java,kotlin,nodejs,figma&theme=light)](https://skillicons.dev)
