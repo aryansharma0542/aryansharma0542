@@ -107,3 +107,15 @@ i use `React.js` for frontend development
 <div align="center">
   <img src="./assets/903278f4-cf84-4c93-a491-fd526c319e20.webp" width="100%" height="250px" alt="Profile Banner">
 </div>
+
+<div align="center">
+
+  <h1>Hi 👋, I'm Aryan Sharma</h1>
+
+  <h3>Frontend Developer | React.js Developer | Flutter Enthusiast</h3>
+
+  <p>
+    I build modern, responsive and user-friendly web applications.
+  </p>
+
+</div>
