@@ -25,14 +25,13 @@ I love *building modern web applications.*
 i use `React.js` for frontend development 
 
 <table>
-<tr>
-<td>Name</td>
-<td>Technology</td>
-</tr>
-<tr>
-<td>Aryan</td>
-<td>React.js</td>    
-</tr>
+    <tr>
+        <th colspan="2">My Skills</th>
+    </tr>
+    <tr>
+        <td>Frontend</td>
+        <td>React.js</td>
+    </tr>
 </table>
 
 <table>
