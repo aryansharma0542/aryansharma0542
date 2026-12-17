@@ -135,3 +135,24 @@ i use `React.js` for frontend development
   </a>
 
 </div>
+
+<h2 align="center">🚀 Featured Projects</h2>
+
+<table width="100%">
+  <tr>
+    <td width="50%" align="center">
+      <h3>🛒 ShopVerse</h3>
+      <p>Modern React.js E-commerce Website</p>
+      <a href="YOUR_SHOPVERSE_REPO_URL">
+        View Project →
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <h3>📱 Flutter Projects</h3>
+      <p>Mobile Application Development</p>
+      <a href="YOUR_FLUTTER_REPO_URL">
+        View Project →
+      </a>
+    </td>
+  </tr>
+</table>
