@@ -1,14 +1,19 @@
-# Hello World!
+# Hi , I'm Aryan Sharma
+
 ## About Me
 
-I am Aryan Sharma.
+I am a **Frontend Developer**
+I love *building modern web applications.*
 
-I am learning Web Development.
-
-
-**My Skills**
+## My Skills
 
 - HTML
 - CSS
 - JavaScript
-- React.js
+- React Js
+- Flutter
+
+## My Github
+[Visit My Github](https://github.com/aryansharma0542)
+
+---
