@@ -10,6 +10,7 @@
 <div align="center">
 
 <img src="./assets/github.svg" width="40" alt="GitHub" >
+<img src="./assets/instagram.svg" width="40" alt="Instagram" >
 
 </div>
 
