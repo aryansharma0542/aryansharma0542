@@ -20,6 +20,7 @@
 ---
 
 ## 👨‍💻 About Me
+<br>
 <table width="100%">
   <tr>
     <td width="54%" valign="top">
