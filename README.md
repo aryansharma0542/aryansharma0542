@@ -105,8 +105,8 @@ Thanks for stopping by — feel free to explore my repositories or reach out.
 
 </div>
 
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&section=header&reversal=false&text=Aryan+Sharma&textBg=false&fontSize=70&fontAlign=50&fontAlignY=50&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60"&desc=MERN+Stack+Learner" />
-</div>
 
+ <div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&section=header&reversal=false&text=Aryan+Sharma&textBg=false&fontSize=50&fontAlign=50&fontAlignY=50&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60"descAlignY=60&desc=MERN+Stack+Learner"/> />
+</div> 
 
