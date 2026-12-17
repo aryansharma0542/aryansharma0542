@@ -78,12 +78,6 @@
       <p><strong>Stack:</strong> <code>React.js · JavaScript · Bootstrap · CSS Modules</code></p>
       <p><a href="https://github.com/aryansharma0542/ShopVerse"><strong>View Repository →</strong></a></p>
     </td>
-    <td width="50%" valign="top">
-      <h3>📱 Flutter Mobile Apps</h3>
-      <p>Cross-platform mobile application experiments focused on responsive layouts, state management, and native Android/iOS ergonomics.</p>
-      <p><strong>Stack:</strong> <code>Flutter · Dart · Android Studio</code></p>
-      <p><a href="https://github.com/aryansharma0542"><strong>View Repository →</strong></a></p>
-    </td>
   </tr>
 </table>
 
