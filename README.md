@@ -86,5 +86,4 @@ i use `React.js` for frontend development
     </tr>
 </table>
 
-<img src="./assets/react.svg" width="50" alt="React Logo"> -->
-<!-- <img src="./assets/react.svg" width="50" alt="React Logo"> -->
+<img src="./assets/react.svg" width="50" alt="React Logo"> 
