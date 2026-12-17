@@ -34,7 +34,7 @@ i use `React.js` for frontend development
     </tr>
 </table>
 
-<table  style="width: 700px; height: 1500px; border: 1px solid black;">
+<table  style="width: 700px; height: 500px; border: 1px solid black;">
     <tr>
         <th>Name</th>
         <th>Technology</th>
