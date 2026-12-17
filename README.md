@@ -1,10 +1,12 @@
- <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&section=header&reversal=false&text=Aryan+Sharma&textBg=false&fontSize=50&fontAlign=50&fontAlignY=50&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=75&desc=MERN+Stack+Learner" width="100" />
-</div> 
 <div align="center">
- <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=3000&pause=1000&width=435&lines=Mern+Stack+Developer" alt="Typing SVG" />
-</div> 
 
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&section=header&reversal=false&text=Aryan+Sharma&textBg=false&fontSize=50&fontAlign=50&fontAlignY=50&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=75&desc=MERN+Stack+Learner" width="100%" />
+
+  <br />
+
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=3000&pause=1000&width=600&center=true&vCenter=true&lines=MERN+Stack+Developer" alt="Typing SVG" />
+
+</div>
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aryansharma0542)
