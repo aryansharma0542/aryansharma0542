@@ -47,3 +47,22 @@ i use `React.js` for frontend development
         <td height="100" align="center">Flutter</td>
     </tr>
 </table>
+
+
+
+<table>
+    <tr>
+        <th>My Skills</th>
+    </tr>
+    <tr>
+        <td>
+            <strong>Frontend Development</strong>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>React.js</li>
+            </ul>
+        </td>
+    </tr>
+</table> ouput de iska
