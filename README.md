@@ -11,7 +11,7 @@
 
 <img src="./assets/github.svg" width="40" alt="GitHub" >
 <img src="./assets/instagram.svg" width="40" alt="Instagram" >
-<img src="./assets/linkedin.svg" alt="linkedin" >
+<img src="./assets/linkedin.svg" width="40" alt="linkedin" >
 
 </div>
 
