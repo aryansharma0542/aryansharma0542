@@ -2,12 +2,6 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&section=header&reversal=false&text=Aryan+Sharma&textBg=false&fontSize=50&fontAlign=50&fontAlignY=50&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=75&desc=MERN+Stack+Learner"/>
 </div> 
 
- 
- 
- <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:2563EB&height=200&section=header&text=Aryan%20Sharma&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Frontend%20Developer%20%C2%B7%20React.js%20%C2%B7%20Flutter%20Enthusiast&descAlignY=60&descSize=16&animation=fadeIn" alt="Aryan Sharma Banner" width="100%" />
-</div> 
-
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=600&size=20&duration=3200&pause=1100&color=2563EB&center=true&vCenter=true&width=620&lines=Frontend+Developer+%26+UI+Crafter;Building+Responsive+React.js+Web+Apps;Exploring+Flutter+%26+AI+Integrations" alt="Typing SVG" />
 </div> 
