@@ -87,7 +87,7 @@
 
 <div align="center">
 <img src="./assets/github (3).svg" width="40" alt = "Git">
-
+<img src="./assets/gmail.svg" width="40" alt ="Email" >
 <br />
 
 ### 💡 *"Code. Create. Learn. Repeat."*
