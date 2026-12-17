@@ -9,7 +9,7 @@
 </div>
 <div align="center">
 
-<img src="./assets/github.svg" alt="GitHub" >
+<img src="./assets/github.svg" width="100" alt="GitHub" >
 
 </div>
 
