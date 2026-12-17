@@ -21,3 +21,5 @@ I love *building modern web applications.*
 ![gadgets](./assets/gadgets.webp)
 
 > I love building modern web applications.
+
+i use `React.js` for frontend development 
