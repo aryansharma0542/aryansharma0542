@@ -8,11 +8,11 @@
 
 </div>
 <div align="center">
-
-<img src="./assets/github (1).svg" width="40" alt="GitHub" >
 <img src="./assets/instagram.svg" width="40" alt="Instagram" >
+&nbsp;&nbsp;&nbsp;
+<img src="./assets/github (1).svg" width="40" alt="GitHub" >
+&nbsp;&nbsp;&nbsp;
 <img src="./assets/linkedin.svg" width="40" alt="linkedin" >
-
 </div>
 
 <p align="center">I build modern, responsive, and user-focused web applications with clean architecture, thoughtful UI/UX, and practical real-world functionality.</p>
