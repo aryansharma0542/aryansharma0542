@@ -9,9 +9,7 @@
 </div>
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aryansharma0542)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aryansharma93516@gmail.com)
-![Profile Views](https://komarev.com/ghpvc/?username=aryansharma0542&color=2563EB&style=for-the-badge&label=PROFILE+VIEWS)
+<img src="./asstes/github.svg" alt="GitHub" />
 
 </div>
 
