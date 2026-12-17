@@ -19,3 +19,5 @@ I love *building modern web applications.*
 ---
 
 ![gadgets](./assets/gadgets.webp)
+
+> I love building modern web applications.
