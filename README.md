@@ -102,3 +102,8 @@ i use `React.js` for frontend development
 [![Aryan's GitHub stats](https://github-stats-extended.vercel.app/api?username=aryansharma0542&show_icons=true)](https://github.com/stats-organization/github-stats-extended)
 
 [![Aryan's GitHub stats](https://github-stats-extended.vercel.app/api?username=aryansharma0542&show_icons=true&custom_title=Aryan's%20GitHub%20Stats)](https://github.com/stats-organization/github-stats-extended)
+
+
+<div align="center">
+  <img src="./assets/903278f4-cf84-4c93-a491-fd526c319e20.webp" width="100%" alt="Profile Banner">
+</div>
