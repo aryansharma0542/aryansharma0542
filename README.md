@@ -7,12 +7,12 @@ I love *building modern web applications.*
 
 ## My Skills
 
-- HTML
-- CSS
-- JavaScript
-- React Js
-- Flutter
-
+- Front end developer
+  - Html
+  - CSS
+  - JS
+  - React
+    
 ## My Github
 [Visit My Github](https://github.com/aryansharma0542)
 
