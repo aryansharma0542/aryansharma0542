@@ -66,3 +66,22 @@ i use `React.js` for frontend development
         </td>
     </tr>
 </table>
+
+
+<table>
+    <tr>
+        <td width="50%">
+            <h3>About Me</h3>
+            <p>I am a Frontend Developer.</p>
+        </td>
+        <td width="50%">
+            <h3>My Skills</h3>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>React.js</li>
+            </ul>
+        </td>
+    </tr>
+</table>
