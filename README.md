@@ -65,4 +65,4 @@ i use `React.js` for frontend development
             </ul>
         </td>
     </tr>
-</table> ouput de iska
+</table>
