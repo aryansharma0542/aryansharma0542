@@ -23,3 +23,14 @@ I love *building modern web applications.*
 > I love building modern web applications.
 
 i use `React.js` for frontend development 
+
+<table>
+<tr>
+<td>Name</td>
+<td>Technology</td>
+</tr>
+<tr>
+<td>Aryan</td>
+<td>React.js</td>    
+</tr>
+</table>
