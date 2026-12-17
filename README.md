@@ -105,5 +105,5 @@ i use `React.js` for frontend development
 
 
 <div align="center">
-  <img src="./assets/903278f4-cf84-4c93-a491-fd526c319e20.webp" width="100%" height="100px" alt="Profile Banner">
+  <img src="./assets/903278f4-cf84-4c93-a491-fd526c319e20.webp" width="100%" height="200px" alt="Profile Banner">
 </div>
