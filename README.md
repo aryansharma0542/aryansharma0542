@@ -1,209 +1,46 @@
-# Hi , I'm Aryan Sharma
-
-## About Me
-
-I am a **Frontend Developer**
-I love *building modern web applications.*
-
-## My Skills
-
-- Front end developer
-  - Html
-  - CSS
-  - JS
-  - React
-    
-## My Github
-[Visit My Github](https://github.com/aryansharma0542)
-
----
-
-![gadgets](./assets/gadgets.webp)
-
-> I love building modern web applications.
-
-i use `React.js` for frontend development 
-
-<table>
-    <tr>
-        <th colspan="2">My Skills</th>
-    </tr>
-    <tr>
-        <td>Frontend</td>
-        <td>React.js</td>
-    </tr>
-</table>
-
-<table>
-    <tr>
-        <th width="350">Name</th>
-        <th width="350">Technology</th>
-    </tr>
-    <tr>
-        <td rowspan="2" align="center">Aryan</td>
-        <td height="100" align="center">React.js</td>
-    </tr>
-    <tr>
-        <td height="100" align="center">Flutter</td>
-    </tr>
-</table>
-
-
-
-<table>
-    <tr>
-        <th>My Skills</th>
-    </tr>
-    <tr>
-        <td>
-            <strong>Frontend Development</strong>
-            <ul>
-                <li>HTML</li>
-                <li>CSS</li>
-                <li>JavaScript</li>
-                <li>React.js</li>
-            </ul>
-        </td>
-    </tr>
-</table>
-
-
-<table>
-    <tr>
-        <td width="50%">
-            <h3>About Me</h3>
-            <p>I am a Frontend Developer.</p>
-        </td>
-        <td width="50%">
-            <h3>My Skills</h3>
-            <ul>
-                <li>HTML</li>
-                <li>CSS</li>
-                <li>JavaScript</li>
-                <li>React.js</li>
-            </ul>
-        </td>
-    </tr>
-</table>
-
-<img src="./assets/react.svg" width="50" alt="React Logo"> 
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=25&duration=3000&pause=1000&color=42F79C&background=FF70B300&width=435&lines=Mern+Stack+Developer;Reactjs+Developer;Flutter+Enthusiast)](https://git.io/typing-svg)
-
-
-[![My Skills](https://skillicons.dev/icons?i=java,kotlin,nodejs,figma&theme=light)](https://skillicons.dev)
-
-[![Aryan's GitHub stats](https://github-stats-extended.vercel.app/api?username=aryansharma0542)](https://github.com/stats-organization/github-stats-extended)
-
-[![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=aryansharma0542)](https://github.com/stats-organization/github-stats-extended)
-
-[![Aryan's GitHub stats](https://github-stats-extended.vercel.app/api?username=aryansharma0542&theme=dark)](https://github.com/stats-organization/github-stats-extended)
-
-[![Aryan's GitHub stats](https://github-stats-extended.vercel.app/api?username=aryansharma0542&show_icons=true)](https://github.com/stats-organization/github-stats-extended)
-
-[![Aryan's GitHub stats](https://github-stats-extended.vercel.app/api?username=aryansharma0542&show_icons=true&custom_title=Aryan's%20GitHub%20Stats)](https://github.com/stats-organization/github-stats-extended)
-
-
 <div align="center">
-  <img src="./assets/903278f4-cf84-4c93-a491-fd526c319e20.webp" width="100%" height="250px" alt="Profile Banner">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:2563EB&height=200&section=header&text=Aryan%20Sharma&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Frontend%20Developer%20%C2%B7%20React.js%20%C2%B7%20Flutter%20Enthusiast&descAlignY=60&descSize=16&animation=fadeIn" alt="Aryan Sharma Banner" width="100%" />
 </div>
 
 <div align="center">
-
-  <h1>Hi 👋, I'm Aryan Sharma</h1>
-
-  <h3>Frontend Developer | React.js Developer | Flutter Enthusiast</h3>
-
-  <p>
-    I build modern, responsive and user-friendly web applications.
-  </p>
-
+  <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=600&size=20&duration=3200&pause=1100&color=2563EB&center=true&vCenter=true&width=620&lines=Frontend+Developer+%26+UI+Crafter;Building+Responsive+React.js+Web+Apps;Exploring+Flutter+%26+AI+Integrations" alt="Typing SVG" />
 </div>
 
 <div align="center">
-
-  <a href="https://github.com/aryansharma0542">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-
-  <a href="YOUR_LINKEDIN_URL">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-
-  <a href="YOUR_INSTAGRAM_URL">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-
-</div>
-
-<h2 align="center">🚀 Featured Projects</h2>
-
-<table width="100%">
-  <tr>
-    <td width="50%" align="center">
-      <h3>🛒 ShopVerse</h3>
-      <p>Modern React.js E-commerce Website</p>
-      <a href="YOUR_SHOPVERSE_REPO_URL">
-        View Project →
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <h3>📱 Flutter Projects</h3>
-      <p>Mobile Application Development</p>
-      <a href="YOUR_FLUTTER_REPO_URL">
-        View Project →
-      </a>
-    </td>
-  </tr>
-</table>
-
-
-
- <div align="center">
-
-<img src="./assets/profile-banner.png" width="100%" alt="Aryan Sharma Profile Banner" />
-
-# Hi 👋, I'm Aryan Sharma
-
-### Frontend Developer | React.js Developer | Flutter Enthusiast
-
-I build modern, responsive and user-friendly web applications with a focus on clean code, creative UI/UX and real-world functionality.
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aryansharma0542)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](YOUR_INSTAGRAM_URL)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aryansharma93516@gmail.com)
+![Profile Views](https://komarev.com/ghpvc/?username=aryansharma0542&color=2563EB&style=for-the-badge&label=PROFILE+VIEWS)
 
 </div>
+
+<p align="center">I build modern, responsive, and user-focused web applications with clean architecture, thoughtful UI/UX, and practical real-world functionality.</p>
 
 ---
 
 ## 👨‍💻 About Me
 
-<table>
-<tr>
-<td width="55%" valign="top">
-
-- 🎓 B.Tech in Information Technology
-- 💻 Interested in Frontend Development
-- ⚛️ Building projects with React.js
-- 📱 Exploring Flutter & Android Development
-- 🤖 Interested in AI Integration
-- 🚀 Always learning and building something new
-
-</td>
-<td width="45%" valign="top">
-
-### ⚡ Quick Information
-
-- 🌍 Location: India
-- 💡 Primary: React.js
-- 📱 Exploring: Flutter
-- 🛠️ Focus: Web Development
-- 🎯 Goal: Software Developer
-- 📫 Open to opportunities
-
-</td>
-</tr>
+<table width="100%">
+  <tr>
+    <td width="54%" valign="top">
+      <p><strong>What drives my work</strong></p>
+      <ul>
+        <li>🎓 Pursuing <strong>B.Tech in Information Technology</strong></li>
+        <li>⚛️ Crafting clean, component-driven interfaces with <strong>React.js</strong></li>
+        <li>📱 Building cross-platform mobile experiences in <strong>Flutter &amp; Dart</strong></li>
+        <li>🤖 Exploring practical <strong>AI integrations</strong> for everyday web apps</li>
+      </ul>
+    </td>
+    <td width="46%" valign="top">
+      <p><strong>Quick Snapshot</strong></p>
+      <ul>
+        <li>🌍 <strong>Based in:</strong> India</li>
+        <li>🚀 <strong>Building:</strong> ShopVerse — React.js E-Commerce Experience</li>
+        <li>📚 <strong>Exploring:</strong> Flutter, Dart & AI API Integrations</li>
+        <li>📫 <strong>Status:</strong> Open to Frontend & Software Developer roles</li>
+      </ul>
+    </td>
+  </tr>
 </table>
 
 ---
@@ -212,30 +49,23 @@ I build modern, responsive and user-friendly web applications with a focus on cl
 
 <div align="center">
 
-### Frontend Development
-
-![My Skills](https://skillicons.dev/icons?i=html,css,js,react,bootstrap)
-
-### Mobile Development
-
-![Mobile Skills](https://skillicons.dev/icons?i=dart,flutter,androidstudio)
-
-### Tools & Technologies
-
-![Tools](https://skillicons.dev/icons?i=git,github,vscode,figma,npm)
+[![My Skills](https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind,dart,flutter,androidstudio,git,github,vscode,figma,npm&perline=7&theme=dark)](https://skillicons.dev)
 
 </div>
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Analytics
 
 <div align="center">
+<table>
+  <tr>
+    <td width="52%" align="center"><img src="https://github-stats-extended.vercel.app/api?username=aryansharma0542&show_icons=true&theme=tokyonight&hide_border=true" alt="Aryan Sharma's GitHub Stats" width="100%" /></td>
+    <td width="48%" align="center"><img src="https://github-stats-extended.vercel.app/api/top-langs/?username=aryansharma0542&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="100%" /></td>
+  </tr>
+</table>
 
-[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=aryansharma0542&show_icons=true&theme=dark)](https://github.com/stats-organization/github-stats-extended)
-
-[![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=aryansharma0542&theme=dark)](https://github.com/stats-organization/github-stats-extended)
-
+<img src="https://streak-stats.demolab.com?user=aryansharma0542&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
 
 ---
@@ -243,58 +73,38 @@ I build modern, responsive and user-friendly web applications with a focus on cl
 ## 🚀 Featured Projects
 
 <table width="100%">
-<tr>
-<td width="50%" valign="top">
-
-<h3>🛒 ShopVerse</h3>
-
-A modern React.js e-commerce website featuring product browsing, shopping cart, wishlist, authentication UI and order tracking.
-
-**Tech:** React.js, JavaScript, Bootstrap, CSS Modules
-
-<a href="https://github.com/aryansharma0542/ShopVerse">View Project →</a>
-
-</td>
-<td width="50%" valign="top">
-
-<h3>📱 Flutter Development</h3>
-
-Exploring cross-platform mobile application development using Flutter and Dart.
-
-**Tech:** Flutter, Dart, Android Studio
-
-<a href="YOUR_FLUTTER_REPOSITORY_URL">View Project →</a>
-
-</td>
-</tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🛒 ShopVerse</h3>
+      <p>A modern React.js e-commerce platform featuring product browsing, shopping cart, wishlist, authentication UI, and order tracking.</p>
+      <p><strong>Stack:</strong> <code>React.js · JavaScript · Bootstrap · CSS Modules</code></p>
+      <p><a href="https://github.com/aryansharma0542/ShopVerse"><strong>View Repository →</strong></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📱 Flutter Mobile Apps</h3>
+      <p>Cross-platform mobile application experiments focused on responsive layouts, state management, and native Android/iOS ergonomics.</p>
+      <p><strong>Stack:</strong> <code>Flutter · Dart · Android Studio</code></p>
+      <p><a href="https://github.com/aryansharma0542"><strong>View Repository →</strong></a></p>
+    </td>
+  </tr>
 </table>
 
 ---
 
-## 📬 Connect With Me
+## 📬 Let's Connect
 
 <div align="center">
 
-<a href="mailto:YOUR_EMAIL@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact%20Me-F4511E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-</a>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aryansharma0542)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aryansharma93516@gmail.com)
 
-<a href="YOUR_LINKEDIN_URL">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-</a>
+<br />
 
-<a href="https://github.com/aryansharma0542">
-  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-</a>
+### 💡 *"Code. Create. Learn. Repeat."*
+Thanks for stopping by — feel free to explore my repositories or reach out.
 
 </div>
 
----
-
 <div align="center">
-
-### 💡 "Code. Create. Learn. Repeat."
-
-Thanks for visiting my profile! 😊
-
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:2563EB&height=105&section=footer" alt="Footer Wave" width="100%" />
 </div>
