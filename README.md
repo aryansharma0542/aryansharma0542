@@ -96,3 +96,5 @@ i use `React.js` for frontend development
 [![Aryan's GitHub stats](https://github-stats-extended.vercel.app/api?username=aryansharma0542)](https://github.com/stats-organization/github-stats-extended)
 
 [![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=aryansharma0542)](https://github.com/stats-organization/github-stats-extended)
+
+[![Aryan's GitHub stats](https://github-stats-extended.vercel.app/api?username=aryansharma0542&theme=dark)](https://github.com/stats-organization/github-stats-extended)
