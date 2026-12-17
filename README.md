@@ -17,3 +17,5 @@ I love *building modern web applications.*
 [Visit My Github](https://github.com/aryansharma0542)
 
 ---
+
+![gadgets](./assts/gadgets.webp)
