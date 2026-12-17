@@ -18,4 +18,4 @@ I love *building modern web applications.*
 
 ---
 
-![gadgets](./assts/gadgets.webp)
+![gadgets](./assets/gadgets.webp)
