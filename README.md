@@ -36,11 +36,14 @@ i use `React.js` for frontend development
 
 <table>
     <tr>
-        <th colspan="2">My Skills</th>
+        <th>Name</th>
+        <th>Technology</th>
     </tr>
-
     <tr>
-        <td>Frontend</td>
+        <td rowspan="2">Aryan</td>
         <td>React.js</td>
+    </tr>
+    <tr>
+        <td>Flutter</td>
     </tr>
 </table>
