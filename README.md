@@ -34,16 +34,16 @@ i use `React.js` for frontend development
     </tr>
 </table>
 
-<table  style="width: 700px; height: 500px; border: 1px solid black;">
+<table>
     <tr>
-        <th>Name</th>
-        <th>Technology</th>
+        <th width="350">Name</th>
+        <th width="350">Technology</th>
     </tr>
     <tr>
-        <td rowspan="2">Aryan</td>
-        <td>React.js</td>
+        <td rowspan="2" align="center">Aryan</td>
+        <td height="100" align="center">React.js</td>
     </tr>
     <tr>
-        <td>Flutter</td>
+        <td height="100" align="center">Flutter</td>
     </tr>
 </table>
