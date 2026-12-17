@@ -34,3 +34,14 @@ i use `React.js` for frontend development
 <td>React.js</td>    
 </tr>
 </table>
+
+<table>
+    <tr>
+        <th colspan="2">My Skills</th>
+    </tr>
+
+    <tr>
+        <td>Frontend</td>
+        <td>React.js</td>
+    </tr>
+</table>
