@@ -47,7 +47,7 @@
 
 <div align="center">
 
-[![My Skills](https://skillicons.dev/icons?i=html,css,js,react,bootstrap,git,github,vscode&perline=7&theme=dark)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=html,css,js,react,bootstrap,git,github,vscode,java,dart&perline=7&theme=dark)](https://skillicons.dev)
 
 </div>
 
