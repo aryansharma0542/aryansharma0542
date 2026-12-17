@@ -34,10 +34,9 @@
     <td width="46%" valign="top">
       <p><strong>Quick Snapshot</strong></p>
       <ul>
-        <li>🌍 <strong>Based in:</strong> India</li>
-        <li>🚀 <strong>Building:</strong> ShopVerse — React.js E-Commerce Experience</li>
-        <li>📚 <strong>Exploring:</strong> Flutter, Dart & AI API Integrations</li>
-        <li>📫 <strong>Status:</strong> Open to Frontend & Software Developer roles</li>
+  <li>🎓 <strong>B.Tech in Information Technology</strong></li>
+ <li>🤖 Interested in <strong>AI Integration</strong></li>
+  <li>🌍 Based in <strong>India</strong></li>
       </ul>
     </td>
   </tr>
