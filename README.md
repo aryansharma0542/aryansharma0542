@@ -26,7 +26,7 @@
     <td width="54%" valign="top">
       <p><strong>What drives my work</strong></p>
       <ul>
-        <li>🎓 Pursuing <strong>B.Tech in Information Technology</strong></li>
+        <li>🎓 <strong>B.Tech in Information Technology</strong></li>
         <li>⚛️ Crafting clean, component-driven interfaces with <strong>React.js</strong></li>
         <li>📱 Building cross-platform mobile experiences in <strong>Flutter &amp; Dart</strong></li>
         <li>🤖 Exploring practical <strong>AI integrations</strong> for everyday web apps</li>
