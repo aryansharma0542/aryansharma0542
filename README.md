@@ -77,9 +77,6 @@
       <p>A modern React.js e-commerce platform featuring product browsing, shopping cart, wishlist, authentication UI, and order tracking.</p>
       <p><strong>Stack:</strong> <code>React.js · JavaScript · Bootstrap · CSS Modules</code></p>
       <p><a href="https://github.com/aryansharma0542/ShopVerse"><strong>View Repository →</strong></a></p>
-      <a href="https://github.com/aryansharma0542/ShopVerse"
-   style="text-decoration: none;">
-   <strong>View Repository →</strong>
 </a>
     </td>
   </tr>
