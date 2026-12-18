@@ -21,8 +21,6 @@
 
 <h2 align="left">👨‍💻 About Me</h2>
 
-<br />
-
 <table width="100%">
   <tr>
     <td width="54%" valign="top">
