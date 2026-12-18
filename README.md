@@ -49,7 +49,6 @@
 ## 🛠️ Tech Stack
 
 <br />
-<br />
 
 <div align="center">
 
@@ -61,7 +60,6 @@
 
 ## 📊 GitHub Analytics
 
-<br />
 <br />
 
 <div align="center">
@@ -80,7 +78,6 @@
 ## 🚀 Featured Projects
 
 <br />
-<br />
 
 <table width="100%">
   <tr>
@@ -97,7 +94,6 @@
 
 ## 📬 Let's Connect
 
-<br />
 <br />
 
 <div align="center">
