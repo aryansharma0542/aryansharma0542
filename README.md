@@ -20,6 +20,10 @@
 ---
 
 ## 👨‍💻 About Me
+
+<br />
+<br />
+
 <table width="100%">
   <tr>
     <td width="54%" valign="top">
@@ -44,6 +48,9 @@
 
 ## 🛠️ Tech Stack
 
+<br />
+<br />
+
 <div align="center">
 
 [![My Skills](https://skillicons.dev/icons?i=html,css,js,react,bootstrap,git,github,vscode,java,dart&perline=7&theme=dark)](https://skillicons.dev)
@@ -53,6 +60,9 @@
 ---
 
 ## 📊 GitHub Analytics
+
+<br />
+<br />
 
 <div align="center">
 <table>
@@ -69,6 +79,9 @@
 
 ## 🚀 Featured Projects
 
+<br />
+<br />
+
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
@@ -83,6 +96,9 @@
 ---
 
 ## 📬 Let's Connect
+
+<br />
+<br />
 
 <div align="center">
 <img src="./assets/github (3).svg" width="40" alt = "Git">
